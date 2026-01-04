@@ -1,0 +1,25 @@
+# Python Boilerplate
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Project Specific Data (Don't commit these!)
+faces_db.json
+*.jpg
+*.png
+*.log
+
+# Temporary/Cache files
+.pytest_cache/
+.ruff_cache/
+temp_register.jpg
+debug_crop.jpg
+
+# OS Specific
+.DS_Store
+Thumbs.db

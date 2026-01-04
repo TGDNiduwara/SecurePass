@@ -1,0 +1,21 @@
+[project]
+name = "securepass"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "keras-facenet>=0.3.2",
+    "mtcnn>=1.0.0",
+    "numpy>=2.4.0",
+    "opencv-python>=4.11.0.86",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.52.2",
+    "tensorflow>=2.20.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.14.10",
+]
